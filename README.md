@@ -1,0 +1,31 @@
+# Module Onboarding client
+
+A dart dashboard feature package
+
+## Features
+
+
+## Getting started
+
+
+## Running Tests
+
+The package utilizes flutter test to run tests.
+```bash
+flutter test --coverage
+coverde report
+```
+
+## Generating Dependencies
+
+The package utilizes injectable package for DI:
+To generate new dependencies:
+```bash
+dart run build_runner build --delete-conflicting-outputs
+```
+
+## Running code analysis and fixing errors
+```bash
+flutter analyze
+dart fix --apply
+```

@@ -1,0 +1,30 @@
+name: onboarding_client_flutter
+description: "A new Flutter project."
+version: 0.0.1
+homepage:
+
+publish_to: none
+
+environment:
+  sdk: ^3.10.7
+  flutter: ">=1.17.0"
+
+dependencies:
+  core_flutter:
+    git:
+      url: git@github.com:lenblazy/core_flutter.git
+  flutter:
+    sdk: flutter
+  get_it:
+  injectable:
+
+
+dev_dependencies:
+  build_runner:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  injectable_generator:
+  mocktail:
+
+flutter:
